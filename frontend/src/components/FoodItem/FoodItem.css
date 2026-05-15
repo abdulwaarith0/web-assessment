@@ -80,3 +80,8 @@
 .food-item-counter img{
     width: 30px;
 }
+
+.food-item-counter p{
+    min-width: 18px;
+    text-align: center;
+}
